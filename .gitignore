@@ -1,0 +1,27 @@
+# Rust / Cargo
+/target/
+**/target/
+Cargo.lock
+
+# Node / Frontend
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Environment & secrets
+.env
+**/.env
+!.env.example
+!**/.env.example
+/docs
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
