@@ -46,4 +46,3 @@ cd docker && cp .env.example .env && docker compose up --build
 cd apps/desktop && npm install && npm run tauri dev
 ```
 
-Para ver el plan completo de arquitectura, modelo de datos, seguridad y fases de desarrollo, revisa [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
